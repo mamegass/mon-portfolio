@@ -5,9 +5,10 @@ export default function Navbar() {
   return (
 
     <nav className="flex justify-between items-center p-6 bg-red-700 text-white">
-      
-      <h1 className="text-xl font-bold hover:text-yellow-400 transition">
-        My Portfolio
+
+
+      <h1 className="text-2xl font-bold text-white bg-gradient-to-r from-yellow-400 to-red-500  px-3 py-1 rounded-lg shadow-lg">
+       MGD
       </h1>
 
       <ul className="flex gap-6">
